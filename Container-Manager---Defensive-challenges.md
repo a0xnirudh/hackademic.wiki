@@ -38,9 +38,9 @@ This is the place where challenge authors can create and place their challenges.
 
 ### Creating Challenges:
 
-The vulnerable piece of code is given to the user in an editor called [Ace Editor](/editor/). So here is how you can add challenges (Based on PHP):
+The vulnerable piece of code is given to the user in an editor called [Ace Editor](/editor/). So here is how you can add challenges (Based on PHP, same example can be adapted for any language):
 
-* Make a copy of the entire directory `samplechallenge` and rename it to your challenge name `without spaces` (while renaming, don't give spaces) !
+* Make a copy of the entire directory `samplechallenge` and rename it to your challenge name `without spaces`!
 
 *  Open `index.html`.
 
@@ -67,7 +67,7 @@ The vulnerable piece of code is given to the user in an editor called [Ace Edito
 
 ```html
 <div id="editor">
-    Place your vulnerable PHP code here
+    Place your vulnerable code here
 </div>
 ```
 
